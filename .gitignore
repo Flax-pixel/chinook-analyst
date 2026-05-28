@@ -1,0 +1,12 @@
+bin/
+lib/
+include/
+etc/
+share/
+pyvenv.cfg
+.env
+__pycache__/
+*.pyc
+.DS_Store
+csvs/
+query/
